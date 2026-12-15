@@ -1,0 +1,14 @@
+{
+  "name": "draco",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": {
+    "command": "mkdir -p public && cp index.html app.js style.css config.js sw.js logo.webp icon-192.png icon-512.png manifest.webmanifest _headers public/"
+  },
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
