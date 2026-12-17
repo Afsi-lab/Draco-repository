@@ -1,3 +1,10 @@
+# v2.0-beta.2
+
+- Removed duplicate registration button for signed-out users.
+- Centralized login and logout in the welcome card.
+- Separate registration and login entry points.
+- User confirmed login, boat card, history, fuel economy, propeller calculator and mobile display in beta.1. Maintenance CRUD remains unverified in browser.
+
 # v2.0-beta.1
 
 - New homepage and reference fuel economy curve.
