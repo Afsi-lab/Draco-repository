@@ -1,3 +1,10 @@
+# v2.0-beta.3
+
+- Registration and login side by side.
+- Measurement series selector integrated with fuel economy chart below navigation.
+- Chart follows selected series.
+- Syntax and simulated DOM checks passed; visual mobile verification pending.
+
 # v2.0-beta.2
 
 - Removed duplicate registration button for signed-out users.
