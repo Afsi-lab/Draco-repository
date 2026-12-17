@@ -1,3 +1,10 @@
+# v2.0-beta.4
+
+- Clarify that the built-in measurements are real owner-supplied data.
+- Distinguish shared measurements from personal measurements.
+- Load public shared series on the homepage.
+- JavaScript syntax checked; browser verification pending.
+
 # v2.0-beta.3
 
 - Registration and login side by side.
