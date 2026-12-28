@@ -1,3 +1,9 @@
+## 2026-12-28 – Avvikling av separat betaadresse
+
+- Innlogging på hovedadressen bekreftet av bruker.
+- Offentlig workers.dev-adresse for draco-beta deaktivert og verifisert i Cloudflare. Worker beholdt som reserve.
+- Videre utvikling skjer på main. Ingen databaseendringer.
+
 # 2026-12-28 — Consolidation
 
 - Promote v2.0-beta.4 to the main production address.
