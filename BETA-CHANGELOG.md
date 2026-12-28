@@ -1,3 +1,10 @@
+## v2.0-beta.5 – 2026-12-28
+
+- Enkel båtregistrering med modell som eneste obligatoriske felt.
+- Båtkort tilgjengelig før første måling; eksisterende tom måleserie brukes internt.
+- Veiledning for første måling med RPM og GPS-fart, valgfritt forbruk.
+- Ingen skjemaendring i databasen. Syntaks og simulert visning testet.
+
 ## 2026-12-28 – Avvikling av separat betaadresse
 
 - Innlogging på hovedadressen bekreftet av bruker.
