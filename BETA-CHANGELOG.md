@@ -1,3 +1,10 @@
+## 2.0.7 – 2026-12-28
+
+- Frivillig deling direkte fra båtkortet, med synlig delingsstatus.
+- Oversikt over delte serier og målepunkter, forbedret propellsøk.
+- Felles målinger lastes også på forsiden og båtkortet.
+- Ingen databaseendringer. Syntaks og simulert søk/visning testet.
+
 ## 2.0.6 – 2026-12-28
 
 - Forenklet versjonsnummer uten beta.
