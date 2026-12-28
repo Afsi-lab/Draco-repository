@@ -1,3 +1,9 @@
+# 2026-12-28 — Consolidation
+
+- Promote v2.0-beta.4 to the main production address.
+- Archive v1.1 in archive-v1.1; continue development on main.
+- No database or feature changes.
+
 # v2.0-beta.4
 
 - Clarify that the built-in measurements are real owner-supplied data.
