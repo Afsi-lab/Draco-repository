@@ -1,3 +1,9 @@
+## 2.0.8
+
+- Tekniske måledata publiseres automatisk ved lagring; eksisterende serier oppdatert.
+- Båtnavn erstattes med modell i offentlig visning. Private notater og vedlikehold holdes utenfor.
+- Delingsknapper fjernet; informasjon ved registrering og måling.
+
 ## 2.0.7 – 2026-12-28
 
 - Frivillig deling direkte fra båtkortet, med synlig delingsstatus.
