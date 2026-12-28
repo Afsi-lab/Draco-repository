@@ -1,3 +1,10 @@
+## 2.0.6 – 2026-12-28
+
+- Forenklet versjonsnummer uten beta.
+- Gradvis innsikt i båtkortet: fart, beregnet økonomi, estimert rekkevidde og fartskurve.
+- Beste målte økonomi krever flere forbrukspunkter; ingen påstand om optimal marsjfart.
+- Testet syntaks og simulert visning med null, ett og flere punkter. Sammenligning over tid gjenstår.
+
 ## v2.0-beta.5 – 2026-12-28
 
 - Enkel båtregistrering med modell som eneste obligatoriske felt.
